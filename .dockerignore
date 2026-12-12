@@ -1,0 +1,9 @@
+.git
+**/node_modules
+**/dist
+**/build
+**/.env
+**/.env.*
+**/*.db
+**/*.db-journal
+**/backups
